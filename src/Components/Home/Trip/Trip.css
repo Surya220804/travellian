@@ -1,0 +1,143 @@
+.trip-container{
+    width: 100%;
+}
+.trip-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+.trip-h3::after{
+    content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 25%;
+  height: 0.4rem;
+  background-color: var(--bg-btn);
+}
+
+.btn-wrapper {
+    position: relative;
+    display: inline-block;
+    margin: 2rem 1rem;
+}
+
+.trip-btn {
+    position: relative;
+    z-index: 999;
+    font-size: 1.8rem;
+}
+
+.left {
+    background-color: var(--bg-black);
+    width: 35px;
+    height: 30px;
+    position: absolute;
+    left: -15px;
+    top: -12px;
+    z-index: 1;
+}
+
+.right {
+    background-color: var(--color-p);
+    width: 35px;
+    height: 30px;
+    position: absolute;
+    bottom: -10px;
+    left: 160px;
+    z-index: 1;
+}
+
+.place-price, .rating {
+    display: flex;
+    justify-content: space-between;
+}
+
+.place-name {
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+.location-name {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 2.8rem;
+}
+
+.star {
+    color: #FFC107;
+    font-size: 1.2rem;
+}
+
+.trip-container {
+    display:flex;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+}
+
+
+picture {
+    display: flex;
+}
+
+.trip-grid-item:nth-child(2) picture img {
+    margin: -3rem 0 0 0;
+}
+
+
+.trip-grid-item:nth-child(1) > *,
+.trip-grid-item:nth-child(3) > * {
+    display: none;
+}
+
+.trip-grid-item:nth-child(1) picture,
+.trip-grid-item:nth-child(3) picture {
+    display: block;
+}
+@media screen and (max-width: 1200px) {
+    .trip-container{
+        flex-direction: column;
+        gap: 3rem;
+    }
+}
+@media screen and (max-width: 768px) {
+    .trip-container {
+        display: block;
+    }
+    .trip-grid {
+        display: block;
+        gap: 2rem;
+    }
+
+    .trip-grid-item:nth-child(1) > *,
+    .trip-grid-item:nth-child(3) > * {
+        display: flex;
+        justify-content: space-between;
+    }
+    .trip-grid-item:nth-child(2) picture img {
+        margin: 0;
+    }
+    .place-name {
+        font-size: 2.4rem;
+    }
+
+    .location-name {
+        font-size: 3.2rem;
+    }
+}
+@media screen and (max-width: 480px) {
+    .place-name{
+        font-size: 1.8rem;
+    }
+    .location-name{
+        font-size: 2.8rem;
+    }
+    .trip-btn{
+       margin:0 auto;
+    }
+}

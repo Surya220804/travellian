@@ -1,0 +1,121 @@
+nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+.nav-brand {
+    width: 10rem;
+}
+
+.menu-icons {
+    display: none; 
+}
+
+.close {
+    color: #eb648c;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color:var(--color-primary-white);
+    font-size: 2rem;
+    font-weight: 400;
+}
+.nav-link.active{
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+    border-bottom: 3px solid var(--bg-btn);
+}
+/* – */
+
+.nav-cta{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.nav-cta a{
+    color: var(--color-primary-white);
+    font-size: 2rem;
+    
+}
+
+
+.whitespace {
+    white-space: nowrap;
+}
+@media screen and (max-width: 800px) {
+     header {
+        height: auto; 
+    }
+    nav{
+        justify-content: space-between;
+    }
+    .menu-icons {
+        display: block;
+        font-size: 3.5rem;
+        cursor: pointer;
+    }
+    .open{
+        color: var(--color-primary-white);
+
+    }
+  .nav-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+
+.nav-cta a {
+    font-size: 1.6rem;
+    color: #6C63FF;
+}
+
+.nav-cta .btn {
+    padding: 0.8rem 2rem;
+    font-size: 1.6rem;
+    background-color: #3B4CCA;
+}
+
+    .nav-list {
+        width: 25rem;
+        height: 100vh;
+        background-color: #d7d4ed;
+        position: fixed;
+        top: 0;
+        right: -30rem;
+        flex-direction: column;
+        transition: all 650ms ease-in-out;
+        z-index: 10;
+    }
+    .nav-list.active {
+        right: 0;
+    }
+ 
+    .close {
+        position: absolute;
+        top: 1rem;
+        left: 1.5rem;
+    }
+    .nav-item {
+        margin: 1.5rem 0;
+        padding: 0;
+        border-radius: 0;
+    }
+    
+    .nav-link {
+        font-size: 1.6rem;
+        text-transform: uppercase;
+        color: rgba(0, 0, 0, 0.7);
+        background: transparent;
+    }
+}
